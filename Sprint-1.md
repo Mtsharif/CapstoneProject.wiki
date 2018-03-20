@@ -39,10 +39,10 @@ Implement the administrator functionalities of creating and managing users (empl
 * All items page: UI 905 
 * Add items page: UI 906 
 * Edit items page: UI 907
-***
+
 ### What did not go well?
 All use cases and main functionalities were achieved, however, some details were not yet accomplished. Such as enabling the selection of one or more languages an usher speaks during an usher's creation. In addition, the process of uploading files to one property in the usher view was not yet implemented. These delays occurred due to the constant errors reccuring during their implementation which was time consuming, hence, no time was left.
-***
+
 ### How should you improve?
 * To not spend an immense amount of time trying to fix one error and ignoring the other tasks. Thus, when an error does not get resolved within a couple of tries, I should work on the other tasks and then come back to it, so not much time is wasted. 
 * To keep track of all changes and adjustments made to the code to ensure all files are consistent, in order to avoid going back and forth and wasting time in trying to figure out which files has been changed. 
