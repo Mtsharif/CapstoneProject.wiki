@@ -8,8 +8,8 @@ System Implementation 3
 18/04/2018
 ***
 ## Sprint Risks
-Not completing all features and use cases.
-Not finishing the user interface
+* Not completing all features and use cases.
+* Not finishing the user interface
 ***
  ## Sprint Backlog 
 ### Each use case is mentioned below with its corresponding tasks
