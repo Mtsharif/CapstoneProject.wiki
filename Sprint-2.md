@@ -11,18 +11,14 @@ System Implementation
 Not adhering to the planned schedule 
 ***
  ## Sprint Backlog 
-### Objective
-Implement the administrator functionalities of creating and managing users (employees and ushers) as well as items.
-### Tasks
-* Implement user and item view models
-* Implement user and item controllers
-* Implement user and item views  
-* Test all controllers and views 
-### Use Cases
-* Add users 
-* Edit users 
-* Add items 
-***
+### Each use case is mentioned below with its corresponding tasks
+
+* **Use cases 21 and 22: Add users and Edit users**. 
+The implementation of the employees and ushers controllers and the generation of their views. At the end of this sprint, the admin will be able to create users as employees as well as add ushers and manage them.
+
+* **Use cases 23: Add items**. 
+The generation of the item controller and the generation of the index, create, edit, and delete views. By the end of its implementation, the admin will be able to add items to the application as well as manage them.
+
 ## Sprint Retrospective
 ### What went well?
 **All three intended use cases has been achieved, which are:**
