@@ -26,19 +26,10 @@ Implement the administrator functionalities of creating and managing users (empl
 ## Sprint Retrospective
 ### What went well?
 **All three intended use cases has been achieved, which are:**
-* Use case 21: Add users 
-* Use case 22: Edit users 
-* Use case 23: Add items
+* Adding employees to the application and listing, editing and deleting the employees.
+* Adding ushers to the application as well as viewing a list of ushers, editing, and deleting them.
+* Adding items to the application as well as managing the items.
 
-**The user interfaces implemented successfully are:**
-* Login page: UI 100, 200, 300, 400, 500, 600, 700, 800, 900
-* Home page: UI 101, 201, 301, 401, 501, 601, 701, 801, 901
-* All users page: UI 902 
-* Add users page: UI 903
-* Edit users page: UI 904
-* All items page: UI 905 
-* Add items page: UI 906 
-* Edit items page: UI 907
 
 ### What did not go well?
 All use cases and main functionalities were achieved, however, some details were not yet accomplished. Such as enabling the selection of one or more languages an usher speaks during an usher's creation. In addition, the process of uploading files to one property in the usher view was not yet implemented. These delays occurred due to the constant errors reccuring during their implementation which was time consuming, hence, no time was left.
