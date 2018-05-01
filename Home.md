@@ -8,3 +8,7 @@ This wiki demonstrates the scrum logs, which is where the activities of the caps
 [Sprint 2](https://github.com/Mtsharif/CapstoneProject/wiki/Sprint-2)
 
 [Sprint 3](https://github.com/Mtsharif/CapstoneProject/wiki/Sprint-3)
+
+[Sprint 4](https://github.com/Mtsharif/CapstoneProject/wiki/Sprint-4)
+
+[Sprint 5](https://github.com/Mtsharif/CapstoneProject/wiki/Sprint-5)
